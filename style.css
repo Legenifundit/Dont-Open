@@ -1,0 +1,60 @@
+#hid{
+  display: none;
+  cursor: default;
+}
+#hid1{
+  display:none;
+  cursor: default;
+  margin: auto;
+}
+body{
+  background-color: salmon;
+  color:blue;
+  padding: 30px;
+  text-align:center;
+  font-size:30px;
+  justify-content: center;
+}
+#b{
+  border:none;
+  background-color: rgb(19, 19, 205);
+  color:white;
+  padding-left:20px;
+  padding-right:20px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius: 10px; 
+  font-size:20px;
+}
+#b:hover{
+  background-color: rgb(70, 70, 255);
+  cursor: pointer;
+}
+#b:active{
+  background-color: rgb(100, 100, 255);
+}
+a{
+  color:white;
+}
+a:hover{
+  color:rgb(255, 233, 87);
+}
+a:active{
+  opacity: 0.7;
+}
+#war{
+  color:rgb(254, 179, 170);
+}
+#cred{
+  text-align: left;
+  font-size: 20px;
+  color: rgb(253, 187, 179);
+  margin: 0;
+}
+#cred:hover{
+  color:rgb(255, 233, 87);
+  cursor: default;
+}
+img{
+  height: 300px;
+}
